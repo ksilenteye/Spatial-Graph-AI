@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Cypher Route Architect",
+  "description": "Convert natural language queries into accurate Neo4j Cypher queries for road network graphs. Now includes a feature to find the nearest place of a specific type (e.g., cafe, museum) from any location.",
+  "requestFramePermissions": []
+}
